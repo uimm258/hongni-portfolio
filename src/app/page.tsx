@@ -5,7 +5,7 @@ import Image from "next/image";
 const CONTACT = {
   email: "", // e.g. "you@example.com"
   linkedin: "https://linkedin.com/in/hongni-liu",
-  github: "", // e.g. "https://github.com/your-handle"
+  github: "https://github.com/uimm258",
   upwork: "", // your Upwork profile URL, once it's live
 };
 
