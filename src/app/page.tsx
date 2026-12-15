@@ -15,7 +15,7 @@ const PROJECTS = [
     blurb:
       "Stock research dashboard with price and EPS charts, fundamentals, and an AI analyst brief streamed live from the Claude API.",
     tags: ["Next.js", "TypeScript", "Claude API", "Streaming", "Recharts"],
-    demo: "", // Vercel URL after deploy
+    demo: "https://ai-stock-insight-eta.vercel.app",
     code: "https://github.com/uimm258/ai-stock-insight",
     image: "/projects/ai-stock-insight.png",
   },
